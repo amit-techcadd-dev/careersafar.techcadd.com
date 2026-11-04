@@ -17,7 +17,7 @@ export function RoadmapCard({ r, headingLevel = 2 }: { r: CardData; headingLevel
         <div className="min-w-0 flex-1">
           <H className="font-bold leading-snug">{r.title}</H>
           <div className="mt-0.5 flex items-center gap-1.5">
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">Technology</span>
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-primary-ink">Technology</span>
             <TypeTag type={r.type} />
           </div>
         </div>
@@ -29,7 +29,7 @@ export function RoadmapCard({ r, headingLevel = 2 }: { r: CardData; headingLevel
       </div>
       <Link
         href={`/roadmaps/${r.slug}`}
-        className="mt-auto flex items-center justify-center gap-1.5 rounded-xl bg-primary-soft py-2.5 text-sm font-semibold text-primary-ink transition-colors hover:bg-primary-soft-hover"
+        className="mt-auto flex items-center justify-center gap-1.5 rounded-full bg-primary-soft py-2.5 text-sm font-semibold text-primary-ink transition-colors hover:bg-primary-soft-hover"
       >
         View Roadmap <ArrowRight className="size-4" aria-hidden />
         <span className="sr-only">for {r.title}</span>

@@ -8,7 +8,7 @@ export default function HomePage() {
   const careers = all.filter((r) => r.type === "career").length;
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">TechCadd Career Roadmaps</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary-ink">TechCadd Career Roadmaps</p>
       <h1 className="mt-3 max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">
         Find your path into technology, one step at a time.
       </h1>
@@ -18,7 +18,7 @@ export default function HomePage() {
       </p>
       <Link
         href="/roadmaps"
-        className="mt-8 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 font-semibold text-white hover:opacity-90"
+        className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-white shadow-card transition-opacity hover:opacity-90"
       >
         Explore all roadmaps <ArrowRight className="size-4" aria-hidden />
       </Link>

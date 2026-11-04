@@ -15,8 +15,6 @@ const SORTS = {
   az: { label: "A–Z", fn: (a: RoadmapSummary, b: RoadmapSummary) => a.title.localeCompare(b.title) },
 } as const;
 
-const TYPES = { all: "All types", career: "Careers", degree: "Degrees" } as const;
-
 function pick<T extends object>(options: T, value: string | null, fallback: keyof T): keyof T {
   return value !== null && Object.hasOwn(options, value) ? (value as keyof T) : fallback;
 }
@@ -33,7 +31,6 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
   const { saved } = useBookmarks();
 
   const [q, setQ] = useState(() => params.get("q") ?? "");
-  const type = pick(TYPES, params.get("type"), "all");
   const sort = pick(SORTS, params.get("sort"), "popular");
   const savedOnly = params.get("saved") === "1";
 
@@ -48,15 +45,14 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
   const results = useMemo(() => {
     const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
     return roadmaps
-      .filter((r) => type === "all" || r.type === type)
       .filter((r) => !savedOnly || saved.includes(r.slug))
       .filter((r) => terms.every((t) => r.search.includes(t)))
       .sort(SORTS[sort].fn);
-  }, [roadmaps, q, type, sort, savedOnly, saved]);
+  }, [roadmaps, q, sort, savedOnly, saved]);
 
   return (
     <>
-      <div className="mt-6 grid gap-3 md:grid-cols-[2fr_1fr_1fr]">
+      <div className="mt-6 grid gap-3 md:grid-cols-[2fr_1fr]">
         <label className="relative block">
           <span className="sr-only">Search careers</span>
           <Search className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
@@ -70,17 +66,6 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
             placeholder="Search careers, degrees or skills…"
             className="h-12 w-full rounded-xl border border-line bg-surface pl-10 pr-4 text-sm shadow-card placeholder:text-muted focus:border-primary"
           />
-        </label>
-        <label className="relative block">
-          <span className="sr-only">Filter by type</span>
-          <select value={type} onChange={(e) => update("type", e.target.value, "all")} className={selectClass}>
-            {Object.entries(TYPES).map(([k, label]) => (
-              <option key={k} value={k}>
-                {label}
-              </option>
-            ))}
-          </select>
-          <ChevronDown className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
         </label>
         <label className="relative block">
           <span className="sr-only">Sort roadmaps</span>
@@ -131,7 +116,7 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
               setQ("");
               setUrl(pathname);
             }}
-            className="rounded-xl bg-primary-soft px-4 py-2 text-sm font-semibold text-primary-ink hover:bg-primary-soft-hover"
+            className="rounded-full bg-primary-soft px-4 py-2 text-sm font-semibold text-primary-ink hover:bg-primary-soft-hover"
           >
             Clear filters
           </button>

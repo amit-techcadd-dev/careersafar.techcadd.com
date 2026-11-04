@@ -130,7 +130,7 @@ export default async function RoadmapPage({ params }: Props) {
           </span>
           <div>
             <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">
+              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-primary-ink">
                 Technology · {r.type === "career" ? "Career" : "Degree"}
               </span>
               <TypeTag type={r.type} />
@@ -320,16 +320,16 @@ export default async function RoadmapPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="mt-12 flex flex-col items-start gap-4 rounded-2xl bg-primary p-6 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8">
+      <section className="mt-12 flex flex-col items-start gap-4 rounded-2xl bg-navy bg-[radial-gradient(ellipse_at_top_right,rgb(28_83_209/0.55),transparent_60%)] p-6 text-white ring-1 ring-white/10 sm:flex-row sm:items-center sm:justify-between sm:p-8">
         <div>
-          <h2 className="flex items-center gap-2 text-xl font-bold">
-            <Sparkles className="size-5" aria-hidden /> Want guidance on this path?
+          <h2 className="flex items-center gap-2 text-xl font-bold text-white">
+            <Sparkles className="size-5 text-glow" aria-hidden /> Want guidance on this path?
           </h2>
-          <p className="mt-1 text-white/85">Talk to a TechCadd counsellor about becoming a {r.title}.</p>
+          <p className="mt-1 text-white/75">Talk to a TechCadd counsellor about becoming a {r.title}.</p>
         </div>
         <Link
           href="/contact"
-          className="shrink-0 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#3730a3] hover:bg-white/90 focus-visible:outline-white"
+          className="shrink-0 rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink transition-opacity hover:opacity-90 focus-visible:outline-accent"
         >
           Talk to a counsellor
         </Link>
