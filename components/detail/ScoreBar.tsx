@@ -18,14 +18,14 @@ export function ScoreBar({
   return (
     <div>
       <div className="flex items-baseline justify-between gap-2">
-        <span className="text-xs font-semibold uppercase tracking-wider text-muted">{label}</span>
+        <span className="text-sm text-muted">{label}</span>
         <span className="text-sm">
           <span className={`font-bold ${textClass[tone]}`}>{value}</span>{" "}
           <span className="text-muted">{score}/100</span>
         </span>
       </div>
       <div
-        className="mt-2 h-2 overflow-hidden rounded-full bg-surface-2"
+        className="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-2"
         role="meter"
         aria-label={label}
         aria-valuemin={0}

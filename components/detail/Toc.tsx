@@ -19,7 +19,7 @@ function useActiveSection(items: TocItem[]) {
         const first = items.find((i) => visible.has(i.id));
         if (first) setActive(first.id);
       },
-      { rootMargin: "-80px 0px -55% 0px" },
+      { rootMargin: "-110px 0px -55% 0px" },
     );
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
@@ -30,8 +30,8 @@ function useActiveSection(items: TocItem[]) {
 export function TocRail({ items }: { items: TocItem[] }) {
   const active = useActiveSection(items);
   return (
-    <nav aria-label="On this page" className="sticky top-6">
-      <p className="px-3 text-xs font-semibold uppercase tracking-wider text-muted">On this page</p>
+    <nav aria-label="On this page" className="sticky top-20">
+      <p className="px-3 text-sm font-semibold text-heading">On this page</p>
       <ul className="mt-2 space-y-0.5 border-l border-line">
         {items.map((i) => (
           <li key={i.id}>
@@ -63,14 +63,14 @@ export function TocTabs({ items }: { items: TocItem[] }) {
   }, [active]);
 
   return (
-    <nav aria-label="On this page" className="sticky top-0 z-30 -mx-4 border-b border-line bg-bg/95 backdrop-blur sm:-mx-6 lg:hidden">
-      <ul ref={bar} className="no-scrollbar flex gap-1 overflow-x-auto px-4 py-2 sm:px-6">
+    <nav aria-label="On this page" className="sticky top-14 z-30 -mx-4 border-b border-line bg-bg/95 backdrop-blur sm:-mx-6 lg:-mx-10 xl:hidden">
+      <ul ref={bar} className="no-scrollbar flex gap-1 overflow-x-auto px-4 py-2 sm:px-6 lg:px-10">
         {items.map((i) => (
           <li key={i.id} data-id={i.id} className="shrink-0">
             <a
               href={`#${i.id}`}
               aria-current={active === i.id ? "location" : undefined}
-              className={`block rounded-full px-3 py-1.5 text-sm font-medium transition-colors ${
+              className={`block rounded-md px-3 py-1.5 text-sm font-medium transition-colors ${
                 active === i.id ? "bg-primary-soft text-primary-ink" : "text-muted hover:text-ink"
               }`}
             >

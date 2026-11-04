@@ -13,18 +13,10 @@ const toneClass = {
 
 export function DemandPill({ label, score }: { label: string; score: number }) {
   return (
-    <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${toneClass[scoreTone(score, true)]}`}>
+    <span className={`rounded px-1.5 py-0.5 text-xs font-semibold ${toneClass[scoreTone(score, true)]}`}>
       {label} Demand
     </span>
   );
-}
-
-export function TypeTag({ type }: { type: "career" | "degree" }) {
-  return type === "degree" ? (
-    <span className="rounded border border-line bg-surface-2 px-1.5 py-px text-[10px] font-semibold uppercase tracking-wider text-muted">
-      Degree
-    </span>
-  ) : null;
 }
 
 export { toneClass };

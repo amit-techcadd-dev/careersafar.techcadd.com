@@ -1,13 +1,13 @@
 /**
- * The TechCadd wordmark, drawn as a CSS mask so its colour follows the theme
- * (brand navy in light mode, near-white in dark mode) via the --logo token.
+ * The TechCadd wordmark, drawn as a CSS mask so its colour can change: by default
+ * it follows the theme through the --logo token, and `tone="white"` is for navy surfaces.
  */
-export function Logo({ height = 26 }: { height?: number }) {
+export function Logo({ height = 26, tone = "theme" }: { height?: number; tone?: "theme" | "white" }) {
   return (
     <span
       role="img"
       aria-label="TechCadd"
-      className="block bg-[var(--logo)]"
+      className={`block ${tone === "white" ? "bg-white" : "bg-[var(--logo)]"}`}
       style={{
         height,
         aspectRatio: "385 / 89",

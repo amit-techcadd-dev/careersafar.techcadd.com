@@ -23,7 +23,7 @@ function pick<T extends object>(options: T, value: string | null, fallback: keyo
 const setUrl = (url: string) => window.history.replaceState(null, "", url);
 
 const selectClass =
-  "h-12 w-full appearance-none rounded-xl border border-line bg-surface pl-4 pr-10 text-sm shadow-card focus:border-primary";
+  "h-10 w-full appearance-none rounded-md border border-line bg-surface pl-3 pr-9 text-sm focus:border-primary";
 
 export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
   const pathname = usePathname();
@@ -55,7 +55,7 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
       <div className="mt-6 grid gap-3 md:grid-cols-[2fr_1fr]">
         <label className="relative block">
           <span className="sr-only">Search careers</span>
-          <Search className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
+          <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
           <input
             type="search"
             value={q}
@@ -64,7 +64,7 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
               update("q", e.target.value.trim(), "");
             }}
             placeholder="Search careers, degrees or skills…"
-            className="h-12 w-full rounded-xl border border-line bg-surface pl-10 pr-4 text-sm shadow-card placeholder:text-muted focus:border-primary"
+            className="h-10 w-full rounded-md border border-line bg-surface pl-9 pr-3 text-sm placeholder:text-muted focus:border-primary"
           />
         </label>
         <label className="relative block">
@@ -76,7 +76,7 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
               </option>
             ))}
           </select>
-          <ChevronDown className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
+          <ChevronDown className="pointer-events-none absolute right-3 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
         </label>
       </div>
 
@@ -88,7 +88,7 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
           type="button"
           aria-pressed={savedOnly}
           onClick={() => update("saved", savedOnly ? "0" : "1", "0")}
-          className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors ${
+          className={`inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-xs font-semibold transition-colors ${
             savedOnly ? "border-primary bg-primary-soft text-primary-ink" : "border-line bg-surface text-muted hover:text-ink"
           }`}
         >
@@ -98,13 +98,13 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
       </div>
 
       {results.length > 0 ? (
-        <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {results.map((r) => (
             <RoadmapCard key={r.slug} r={r} />
           ))}
         </div>
       ) : (
-        <div className="mt-3 flex flex-col items-center gap-3 rounded-2xl border border-dashed border-line bg-surface px-6 py-16 text-center">
+        <div className="mt-3 flex flex-col items-center gap-3 rounded-lg border border-dashed border-line bg-surface px-6 py-16 text-center">
           <SearchX className="size-8 text-muted" aria-hidden />
           <p className="font-semibold">No roadmaps match</p>
           <p className="text-sm text-muted">
@@ -116,7 +116,7 @@ export function RoadmapFilters({ roadmaps }: { roadmaps: RoadmapSummary[] }) {
               setQ("");
               setUrl(pathname);
             }}
-            className="rounded-full bg-primary-soft px-4 py-2 text-sm font-semibold text-primary-ink hover:bg-primary-soft-hover"
+            className="rounded-md bg-primary-soft px-4 py-2 text-sm font-semibold text-primary-ink hover:bg-primary-soft-hover"
           >
             Clear filters
           </button>

@@ -21,7 +21,7 @@ export function CollegeExplorer({ colleges }: { colleges: Colleges }) {
           <select
             value={stateList.state}
             onChange={(e) => setState(e.target.value)}
-            className="h-10 w-full appearance-none rounded-lg border border-line bg-surface pl-9 pr-9 text-sm focus:border-primary"
+            className="h-10 w-full appearance-none rounded-md border border-line bg-surface pl-9 pr-9 text-sm focus:border-primary"
           >
             {colleges.byState.map((s) => (
               <option key={s.state}>{s.state}</option>
@@ -36,7 +36,7 @@ export function CollegeExplorer({ colleges }: { colleges: Colleges }) {
               type="button"
               aria-pressed={type === t}
               onClick={() => setType(t)}
-              className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+              className={`rounded-md border px-3 py-1 text-xs font-semibold transition-colors ${
                 type === t ? "border-primary bg-primary-soft text-primary-ink" : "border-line bg-surface text-muted hover:text-ink"
               }`}
             >
@@ -55,7 +55,7 @@ export function CollegeExplorer({ colleges }: { colleges: Colleges }) {
 
 function CollegeList({ title, colleges }: { title: string; colleges: College[] }) {
   return (
-    <div className="rounded-xl border border-line">
+    <div className="rounded-lg border border-line">
       <h3 className="border-b border-line px-4 py-3 text-sm font-bold">{title}</h3>
       {colleges.length ? (
         <ul className="divide-y divide-line">
@@ -65,7 +65,7 @@ function CollegeList({ title, colleges }: { title: string; colleges: College[] }
                 <span className="font-medium">{c.name}</span>
                 <span className="block text-xs text-muted">{c.city}</span>
               </span>
-              <span className="shrink-0 rounded-md bg-surface-2 px-2 py-0.5 text-xs text-muted">{c.type}</span>
+              <span className="shrink-0 rounded bg-surface-2 px-1.5 py-0.5 text-xs text-muted">{c.type}</span>
             </li>
           ))}
         </ul>

@@ -1,27 +1,32 @@
 import Link from "next/link";
-import { Home, Map } from "lucide-react";
-import { NavLink } from "./NavLink";
-import { ThemeToggle } from "./ThemeToggle";
+import { getNavGroups, getSearchIndex } from "@/lib/roadmaps";
 import { Logo } from "./Logo";
+import { MobileNav } from "./MobileNav";
+import { NavLink } from "./NavLink";
+import { SearchDialog } from "./SearchDialog";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
   return (
-    <header className="border-b border-line bg-bg">
-      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 pt-3 sm:px-6">
-        <div className="flex items-center justify-between">
-          <Link href="/" className="w-fit py-1" aria-label="TechCadd home">
-            <Logo />
-          </Link>
+    <header className="on-navy sticky top-0 z-40 bg-navy text-white shadow-[inset_0_-1px_0_rgb(255_255_255/0.1)]">
+      <div className="mx-auto flex h-14 max-w-[90rem] items-center gap-3 px-4 sm:px-6">
+        <MobileNav groups={getNavGroups()} />
+        <Link href="/" className="flex items-center gap-3" aria-label="TechCadd Career Roadmaps home">
+          <Logo height={22} tone="white" />
+          <span className="hidden border-l border-white/20 pl-3 font-display text-sm font-semibold text-white/85 md:block">
+            Career Roadmaps
+          </span>
+        </Link>
+        <nav aria-label="Main" className="ml-6 hidden h-full gap-5 text-sm lg:flex">
+          <NavLink href="/" exact>
+            Home
+          </NavLink>
+          <NavLink href="/roadmaps">Roadmaps</NavLink>
+        </nav>
+        <div className="ml-auto flex items-center gap-1 sm:gap-2">
+          <SearchDialog items={getSearchIndex()} />
           <ThemeToggle />
         </div>
-        <nav aria-label="Main" className="-mb-px flex gap-5 text-sm">
-          <NavLink href="/" exact>
-            <Home className="size-4" aria-hidden /> Home
-          </NavLink>
-          <NavLink href="/roadmaps">
-            <Map className="size-4" aria-hidden /> Career Roadmaps
-          </NavLink>
-        </nav>
       </div>
     </header>
   );

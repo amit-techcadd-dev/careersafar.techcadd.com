@@ -29,14 +29,16 @@ export function getRelated(roadmap: Roadmap, count = 4): Roadmap[] {
 /** The subset of fields the listing page needs, to keep the client bundle small. */
 export type RoadmapSummary = Pick<
   Roadmap,
-  "slug" | "rank" | "emoji" | "title" | "type" | "tagline" | "avgSalary" | "salaryMax" | "demand" | "aiRisk"
+  "slug" | "rank" | "title" | "type" | "tagline" | "avgSalary" | "salaryMax" | "demand" | "aiRisk"
 > & { search: string };
+
+const searchText = (r: Roadmap) =>
+  [r.title, r.tagline, ...r.skills.technical, ...(r.skills.tools ?? [])].join(" ").toLowerCase();
 
 export function getSummaries(): RoadmapSummary[] {
   return roadmaps.map((r) => ({
     slug: r.slug,
     rank: r.rank,
-    emoji: r.emoji,
     title: r.title,
     type: r.type,
     tagline: r.tagline,
@@ -44,6 +46,41 @@ export function getSummaries(): RoadmapSummary[] {
     salaryMax: r.salaryMax,
     demand: r.demand,
     aiRisk: r.aiRisk,
-    search: [r.title, r.tagline, ...r.skills.technical, ...(r.skills.tools ?? [])].join(" ").toLowerCase(),
+    search: searchText(r),
+  }));
+}
+
+export type NavItem = Pick<Roadmap, "slug" | "title">;
+export type NavGroup = { label: string; items: NavItem[] };
+
+const az = (type: Roadmap["type"]) =>
+  roadmaps.filter((r) => r.type === type).sort((a, b) => a.title.localeCompare(b.title));
+const navOrder = [...az("career"), ...az("degree")];
+
+/** Sidebar groups, A–Z within each so a reader can scan for a title. */
+export function getNavGroups(): NavGroup[] {
+  const item = ({ slug, title }: Roadmap): NavItem => ({ slug, title });
+  return [
+    { label: "Careers", items: az("career").map(item) },
+    { label: "Degrees", items: az("degree").map(item) },
+  ];
+}
+
+/** The pages before and after this one, in sidebar order. */
+export function getNeighbors(slug: string) {
+  const i = navOrder.findIndex((r) => r.slug === slug);
+  return { prev: navOrder[i - 1], next: navOrder[i + 1] };
+}
+
+export type SearchItem = Pick<Roadmap, "slug" | "title" | "type" | "avgSalary"> & { search: string };
+
+/** Only what the header search needs, because it ships with every page. */
+export function getSearchIndex(): SearchItem[] {
+  return roadmaps.map((r) => ({
+    slug: r.slug,
+    title: r.title,
+    type: r.type,
+    avgSalary: r.avgSalary,
+    search: searchText(r),
   }));
 }
