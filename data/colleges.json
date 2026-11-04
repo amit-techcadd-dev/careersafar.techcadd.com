@@ -1,0 +1,896 @@
+{
+  "national": [
+    {
+      "name": "IITs (Bombay, Delhi, Madras, Kanpur, Kharagpur…)",
+      "city": "Pan-India",
+      "type": "Government"
+    },
+    {
+      "name": "NITs (Trichy, Surathkal, Warangal…)",
+      "city": "Pan-India",
+      "type": "Government"
+    },
+    {
+      "name": "IISc Bengaluru",
+      "city": "Bengaluru",
+      "type": "Deemed"
+    },
+    {
+      "name": "University of Delhi (DU)",
+      "city": "New Delhi",
+      "type": "Government"
+    },
+    {
+      "name": "JNU",
+      "city": "New Delhi",
+      "type": "Government"
+    },
+    {
+      "name": "BHU",
+      "city": "Varanasi",
+      "type": "Government"
+    },
+    {
+      "name": "Jamia Millia Islamia",
+      "city": "New Delhi",
+      "type": "Government"
+    },
+    {
+      "name": "BITS Pilani",
+      "city": "Pilani",
+      "type": "Deemed"
+    },
+    {
+      "name": "Christ University",
+      "city": "Bengaluru",
+      "type": "Deemed"
+    },
+    {
+      "name": "Manipal Academy of Higher Education",
+      "city": "Manipal",
+      "type": "Deemed"
+    },
+    {
+      "name": "VIT Vellore",
+      "city": "Vellore",
+      "type": "Deemed"
+    },
+    {
+      "name": "SRM Institute of Science & Technology",
+      "city": "Chennai",
+      "type": "Deemed"
+    },
+    {
+      "name": "Amity University",
+      "city": "Noida",
+      "type": "Private"
+    },
+    {
+      "name": "Symbiosis International",
+      "city": "Pune",
+      "type": "Deemed"
+    }
+  ],
+  "byState": [
+    {
+      "state": "Punjab",
+      "colleges": [
+        {
+          "name": "Panjab University, Chandigarh",
+          "city": "Chandigarh",
+          "type": "Government"
+        },
+        {
+          "name": "Guru Nanak Dev University (GNDU)",
+          "city": "Amritsar",
+          "type": "Government"
+        },
+        {
+          "name": "Punjabi University",
+          "city": "Patiala",
+          "type": "Government"
+        },
+        {
+          "name": "PEC (Punjab Engineering College)",
+          "city": "Chandigarh",
+          "type": "Government"
+        },
+        {
+          "name": "Thapar Institute of Engineering & Technology",
+          "city": "Patiala",
+          "type": "Deemed"
+        },
+        {
+          "name": "Lovely Professional University (LPU)",
+          "city": "Phagwara",
+          "type": "Private"
+        },
+        {
+          "name": "Chitkara University",
+          "city": "Rajpura",
+          "type": "Private"
+        },
+        {
+          "name": "Chandigarh Group of Colleges (CGC)",
+          "city": "Landran",
+          "type": "Private"
+        },
+        {
+          "name": "GNDEC",
+          "city": "Ludhiana",
+          "type": "Autonomous"
+        }
+      ]
+    },
+    {
+      "state": "Haryana",
+      "colleges": [
+        {
+          "name": "IIT Delhi (nearby NCR)",
+          "city": "NCR",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Kurukshetra",
+          "city": "Kurukshetra",
+          "type": "Government"
+        },
+        {
+          "name": "Maharshi Dayanand University (MDU)",
+          "city": "Rohtak",
+          "type": "Government"
+        },
+        {
+          "name": "Kurukshetra University",
+          "city": "Kurukshetra",
+          "type": "Government"
+        },
+        {
+          "name": "Ashoka University",
+          "city": "Sonipat",
+          "type": "Private"
+        },
+        {
+          "name": "O.P. Jindal Global University",
+          "city": "Sonipat",
+          "type": "Private"
+        },
+        {
+          "name": "Manav Rachna University",
+          "city": "Faridabad",
+          "type": "Deemed"
+        },
+        {
+          "name": "Amity University",
+          "city": "Gurugram",
+          "type": "Private"
+        }
+      ]
+    },
+    {
+      "state": "Delhi",
+      "colleges": [
+        {
+          "name": "University of Delhi (DU)",
+          "city": "New Delhi",
+          "type": "Government"
+        },
+        {
+          "name": "IIT Delhi",
+          "city": "New Delhi",
+          "type": "Government"
+        },
+        {
+          "name": "Jawaharlal Nehru University (JNU)",
+          "city": "New Delhi",
+          "type": "Government"
+        },
+        {
+          "name": "Jamia Millia Islamia",
+          "city": "New Delhi",
+          "type": "Government"
+        },
+        {
+          "name": "Delhi Technological University (DTU)",
+          "city": "New Delhi",
+          "type": "Government"
+        },
+        {
+          "name": "NSUT",
+          "city": "New Delhi",
+          "type": "Government"
+        },
+        {
+          "name": "IIIT Delhi",
+          "city": "New Delhi",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Amity University",
+          "city": "Noida",
+          "type": "Private"
+        }
+      ]
+    },
+    {
+      "state": "Rajasthan",
+      "colleges": [
+        {
+          "name": "IIT Jodhpur",
+          "city": "Jodhpur",
+          "type": "Government"
+        },
+        {
+          "name": "MNIT Jaipur",
+          "city": "Jaipur",
+          "type": "Government"
+        },
+        {
+          "name": "University of Rajasthan",
+          "city": "Jaipur",
+          "type": "Government"
+        },
+        {
+          "name": "BITS Pilani",
+          "city": "Pilani",
+          "type": "Deemed"
+        },
+        {
+          "name": "Manipal University Jaipur",
+          "city": "Jaipur",
+          "type": "Private"
+        },
+        {
+          "name": "LNMIIT",
+          "city": "Jaipur",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Amity University Rajasthan",
+          "city": "Jaipur",
+          "type": "Private"
+        },
+        {
+          "name": "MNIT / RTU affiliated colleges",
+          "city": "Kota",
+          "type": "Government"
+        }
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "colleges": [
+        {
+          "name": "IIT Bombay",
+          "city": "Mumbai",
+          "type": "Government"
+        },
+        {
+          "name": "University of Mumbai",
+          "city": "Mumbai",
+          "type": "Government"
+        },
+        {
+          "name": "Savitribai Phule Pune University",
+          "city": "Pune",
+          "type": "Government"
+        },
+        {
+          "name": "COEP Technological University",
+          "city": "Pune",
+          "type": "Government"
+        },
+        {
+          "name": "VJTI",
+          "city": "Mumbai",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Symbiosis International University",
+          "city": "Pune",
+          "type": "Deemed"
+        },
+        {
+          "name": "NMIMS",
+          "city": "Mumbai",
+          "type": "Deemed"
+        },
+        {
+          "name": "MIT World Peace University",
+          "city": "Pune",
+          "type": "Private"
+        }
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "colleges": [
+        {
+          "name": "IIT Kanpur",
+          "city": "Kanpur",
+          "type": "Government"
+        },
+        {
+          "name": "IIT (BHU) Varanasi",
+          "city": "Varanasi",
+          "type": "Government"
+        },
+        {
+          "name": "Banaras Hindu University (BHU)",
+          "city": "Varanasi",
+          "type": "Government"
+        },
+        {
+          "name": "AMU (Aligarh Muslim University)",
+          "city": "Aligarh",
+          "type": "Government"
+        },
+        {
+          "name": "MNNIT Allahabad",
+          "city": "Prayagraj",
+          "type": "Government"
+        },
+        {
+          "name": "AKTU affiliated colleges",
+          "city": "Lucknow",
+          "type": "Government"
+        },
+        {
+          "name": "Amity University",
+          "city": "Noida",
+          "type": "Private"
+        },
+        {
+          "name": "Bennett University",
+          "city": "Greater Noida",
+          "type": "Private"
+        }
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "colleges": [
+        {
+          "name": "IISc Bengaluru",
+          "city": "Bengaluru",
+          "type": "Deemed"
+        },
+        {
+          "name": "IIT Dharwad",
+          "city": "Dharwad",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Karnataka (Surathkal)",
+          "city": "Mangaluru",
+          "type": "Government"
+        },
+        {
+          "name": "RV College of Engineering",
+          "city": "Bengaluru",
+          "type": "Autonomous"
+        },
+        {
+          "name": "PES University",
+          "city": "Bengaluru",
+          "type": "Private"
+        },
+        {
+          "name": "Manipal Academy of Higher Education",
+          "city": "Manipal",
+          "type": "Deemed"
+        },
+        {
+          "name": "Christ University",
+          "city": "Bengaluru",
+          "type": "Deemed"
+        },
+        {
+          "name": "Bangalore University",
+          "city": "Bengaluru",
+          "type": "Government"
+        }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "colleges": [
+        {
+          "name": "IIT Madras",
+          "city": "Chennai",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Tiruchirappalli",
+          "city": "Tiruchirappalli",
+          "type": "Government"
+        },
+        {
+          "name": "Anna University",
+          "city": "Chennai",
+          "type": "Government"
+        },
+        {
+          "name": "CEG Guindy",
+          "city": "Chennai",
+          "type": "Autonomous"
+        },
+        {
+          "name": "VIT Vellore",
+          "city": "Vellore",
+          "type": "Deemed"
+        },
+        {
+          "name": "SRM Institute of Science & Technology",
+          "city": "Chennai",
+          "type": "Deemed"
+        },
+        {
+          "name": "SSN College of Engineering",
+          "city": "Chennai",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Loyola College",
+          "city": "Chennai",
+          "type": "Autonomous"
+        }
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "colleges": [
+        {
+          "name": "IIT Gandhinagar",
+          "city": "Gandhinagar",
+          "type": "Government"
+        },
+        {
+          "name": "SVNIT Surat",
+          "city": "Surat",
+          "type": "Government"
+        },
+        {
+          "name": "Gujarat University",
+          "city": "Ahmedabad",
+          "type": "Government"
+        },
+        {
+          "name": "DA-IICT",
+          "city": "Gandhinagar",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Nirma University",
+          "city": "Ahmedabad",
+          "type": "Private"
+        },
+        {
+          "name": "Pandit Deendayal Energy University",
+          "city": "Gandhinagar",
+          "type": "Private"
+        },
+        {
+          "name": "CEPT University",
+          "city": "Ahmedabad",
+          "type": "Autonomous"
+        },
+        {
+          "name": "MSU Baroda",
+          "city": "Vadodara",
+          "type": "Government"
+        }
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "colleges": [
+        {
+          "name": "IIT Kharagpur",
+          "city": "Kharagpur",
+          "type": "Government"
+        },
+        {
+          "name": "Jadavpur University",
+          "city": "Kolkata",
+          "type": "Government"
+        },
+        {
+          "name": "University of Calcutta",
+          "city": "Kolkata",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Durgapur",
+          "city": "Durgapur",
+          "type": "Government"
+        },
+        {
+          "name": "IIEST Shibpur",
+          "city": "Howrah",
+          "type": "Government"
+        },
+        {
+          "name": "Presidency University",
+          "city": "Kolkata",
+          "type": "Government"
+        },
+        {
+          "name": "St. Xavier’s College",
+          "city": "Kolkata",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Amity University Kolkata",
+          "city": "Kolkata",
+          "type": "Private"
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "colleges": [
+        {
+          "name": "IIT Hyderabad",
+          "city": "Hyderabad",
+          "type": "Government"
+        },
+        {
+          "name": "IIIT Hyderabad",
+          "city": "Hyderabad",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Osmania University",
+          "city": "Hyderabad",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Warangal",
+          "city": "Warangal",
+          "type": "Government"
+        },
+        {
+          "name": "University of Hyderabad",
+          "city": "Hyderabad",
+          "type": "Government"
+        },
+        {
+          "name": "BITS Pilani Hyderabad",
+          "city": "Hyderabad",
+          "type": "Deemed"
+        },
+        {
+          "name": "CBIT",
+          "city": "Hyderabad",
+          "type": "Autonomous"
+        },
+        {
+          "name": "ICFAI",
+          "city": "Hyderabad",
+          "type": "Deemed"
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "colleges": [
+        {
+          "name": "IIT Tirupati",
+          "city": "Tirupati",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Andhra Pradesh",
+          "city": "Tadepalligudem",
+          "type": "Government"
+        },
+        {
+          "name": "Andhra University",
+          "city": "Visakhapatnam",
+          "type": "Government"
+        },
+        {
+          "name": "IIIT Sri City",
+          "city": "Sri City",
+          "type": "Autonomous"
+        },
+        {
+          "name": "SRM University AP",
+          "city": "Amaravati",
+          "type": "Private"
+        },
+        {
+          "name": "GITAM University",
+          "city": "Visakhapatnam",
+          "type": "Deemed"
+        },
+        {
+          "name": "VIT-AP",
+          "city": "Amaravati",
+          "type": "Private"
+        },
+        {
+          "name": "Sri Venkateswara University",
+          "city": "Tirupati",
+          "type": "Government"
+        }
+      ]
+    },
+    {
+      "state": "Kerala",
+      "colleges": [
+        {
+          "name": "IIT Palakkad",
+          "city": "Palakkad",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Calicut",
+          "city": "Kozhikode",
+          "type": "Government"
+        },
+        {
+          "name": "CUSAT",
+          "city": "Kochi",
+          "type": "Government"
+        },
+        {
+          "name": "University of Kerala",
+          "city": "Thiruvananthapuram",
+          "type": "Government"
+        },
+        {
+          "name": "College of Engineering Trivandrum (CET)",
+          "city": "Thiruvananthapuram",
+          "type": "Government"
+        },
+        {
+          "name": "Amrita Vishwa Vidyapeetham",
+          "city": "Kollam",
+          "type": "Deemed"
+        },
+        {
+          "name": "Mar Athanasius College",
+          "city": "Kothamangalam",
+          "type": "Autonomous"
+        },
+        {
+          "name": "St. Teresa’s College",
+          "city": "Kochi",
+          "type": "Autonomous"
+        }
+      ]
+    },
+    {
+      "state": "Madhya Pradesh",
+      "colleges": [
+        {
+          "name": "IIT Indore",
+          "city": "Indore",
+          "type": "Government"
+        },
+        {
+          "name": "MANIT Bhopal",
+          "city": "Bhopal",
+          "type": "Government"
+        },
+        {
+          "name": "IIIT Bhopal",
+          "city": "Bhopal",
+          "type": "Autonomous"
+        },
+        {
+          "name": "DAVV Indore",
+          "city": "Indore",
+          "type": "Government"
+        },
+        {
+          "name": "SGSITS Indore",
+          "city": "Indore",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Amity University Madhya Pradesh",
+          "city": "Gwalior",
+          "type": "Private"
+        },
+        {
+          "name": "LNCT",
+          "city": "Bhopal",
+          "type": "Private"
+        },
+        {
+          "name": "Barkatullah University",
+          "city": "Bhopal",
+          "type": "Government"
+        }
+      ]
+    },
+    {
+      "state": "Bihar",
+      "colleges": [
+        {
+          "name": "IIT Patna",
+          "city": "Patna",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Patna",
+          "city": "Patna",
+          "type": "Government"
+        },
+        {
+          "name": "Patna University",
+          "city": "Patna",
+          "type": "Government"
+        },
+        {
+          "name": "IIM Bodh Gaya",
+          "city": "Bodh Gaya",
+          "type": "Government"
+        },
+        {
+          "name": "Chanakya National Law University",
+          "city": "Patna",
+          "type": "Government"
+        },
+        {
+          "name": "BIT Patna",
+          "city": "Patna",
+          "type": "Private"
+        },
+        {
+          "name": "Amity University Patna",
+          "city": "Patna",
+          "type": "Private"
+        },
+        {
+          "name": "Nalanda University",
+          "city": "Rajgir",
+          "type": "Government"
+        }
+      ]
+    },
+    {
+      "state": "Chandigarh",
+      "colleges": [
+        {
+          "name": "Panjab University",
+          "city": "Chandigarh",
+          "type": "Government"
+        },
+        {
+          "name": "PEC (Punjab Engineering College)",
+          "city": "Chandigarh",
+          "type": "Government"
+        },
+        {
+          "name": "PGIMER",
+          "city": "Chandigarh",
+          "type": "Government"
+        },
+        {
+          "name": "UIET Panjab University",
+          "city": "Chandigarh",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Chandigarh University",
+          "city": "Mohali",
+          "type": "Private"
+        },
+        {
+          "name": "Chitkara University",
+          "city": "Rajpura",
+          "type": "Private"
+        }
+      ]
+    },
+    {
+      "state": "Himachal Pradesh",
+      "colleges": [
+        {
+          "name": "IIT Mandi",
+          "city": "Mandi",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Hamirpur",
+          "city": "Hamirpur",
+          "type": "Government"
+        },
+        {
+          "name": "Himachal Pradesh University",
+          "city": "Shimla",
+          "type": "Government"
+        },
+        {
+          "name": "Shoolini University",
+          "city": "Solan",
+          "type": "Private"
+        },
+        {
+          "name": "Jaypee University of Information Technology",
+          "city": "Waknaghat",
+          "type": "Private"
+        },
+        {
+          "name": "Chitkara University HP",
+          "city": "Baddi",
+          "type": "Private"
+        }
+      ]
+    },
+    {
+      "state": "Uttarakhand",
+      "colleges": [
+        {
+          "name": "IIT Roorkee",
+          "city": "Roorkee",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Uttarakhand",
+          "city": "Srinagar",
+          "type": "Government"
+        },
+        {
+          "name": "Graphic Era University",
+          "city": "Dehradun",
+          "type": "Deemed"
+        },
+        {
+          "name": "University of Petroleum & Energy Studies (UPES)",
+          "city": "Dehradun",
+          "type": "Private"
+        },
+        {
+          "name": "Doon University",
+          "city": "Dehradun",
+          "type": "Government"
+        },
+        {
+          "name": "HNB Garhwal University",
+          "city": "Srinagar",
+          "type": "Government"
+        }
+      ]
+    },
+    {
+      "state": "Odisha",
+      "colleges": [
+        {
+          "name": "IIT Bhubaneswar",
+          "city": "Bhubaneswar",
+          "type": "Government"
+        },
+        {
+          "name": "NIT Rourkela",
+          "city": "Rourkela",
+          "type": "Government"
+        },
+        {
+          "name": "Utkal University",
+          "city": "Bhubaneswar",
+          "type": "Government"
+        },
+        {
+          "name": "KIIT University",
+          "city": "Bhubaneswar",
+          "type": "Deemed"
+        },
+        {
+          "name": "IIIT Bhubaneswar",
+          "city": "Bhubaneswar",
+          "type": "Autonomous"
+        },
+        {
+          "name": "Siksha O Anusandhan",
+          "city": "Bhubaneswar",
+          "type": "Deemed"
+        }
+      ]
+    }
+  ]
+}

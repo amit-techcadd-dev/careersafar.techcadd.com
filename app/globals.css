@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* Brand tokens. Swap these values for TechCadd's palette. */
+:root {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --surface-2: #f3f2ee;
+  --border: #e8e6e1;
+  --ink: #1b1a1f;
+  --muted: #6a6670;
+  --primary: #4f46e5;
+  --primary-ink: #4338ca;
+  --primary-soft: #eceafd;
+  --primary-soft-hover: #e0ddfb;
+  --good: #1f7a44;
+  --good-soft: #e5f4ea;
+  --warn: #9a5b00;
+  --warn-soft: #fdf2df;
+  --bad: #b42318;
+  --bad-soft: #fde8e6;
+  --shadow: 0 1px 2px rgb(20 18 30 / 0.04), 0 2px 8px rgb(20 18 30 / 0.04);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121116;
+    --surface: #1b1a21;
+    --surface-2: #23222a;
+    --border: #2f2d37;
+    --ink: #f1f0f4;
+    --muted: #a19eaa;
+    --primary: #8b85ff;
+    --primary-ink: #a9a4ff;
+    --primary-soft: #26243f;
+    --primary-soft-hover: #302d52;
+    --good: #6fd39a;
+    --good-soft: #17301f;
+    --warn: #f0b456;
+    --warn-soft: #33270f;
+    --bad: #ff8a80;
+    --bad-soft: #3a1a18;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-soft-hover: var(--primary-soft-hover);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --shadow-card: var(--shadow);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Section anchors clear the sticky mobile tab bar. */
+[data-section] {
+  scroll-margin-top: 4.5rem;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
