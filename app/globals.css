@@ -18,6 +18,7 @@
   --glow: #00d4ff;
   --navy: #060e2b;
   --logo: #0b1a4d;
+  --logo-img: url(/images/logo/techcadd-logo.webp);
   --good: #15803d;
   --good-soft: #e3f5e9;
   --warn: #9a5b00;
@@ -43,6 +44,7 @@
     --primary-soft: #142a63;
     --primary-soft-hover: #1a3478;
     --logo: #ffffff;
+    --logo-img: url(/images/logo/techcadd-logo-light.webp);
     --good: #5fd895;
     --good-soft: #0f2e2a;
     --warn: #ffd23f;
@@ -67,6 +69,7 @@
   --primary-soft: #142a63;
   --primary-soft-hover: #1a3478;
   --logo: #ffffff;
+  --logo-img: url(/images/logo/techcadd-logo-light.webp);
   --good: #5fd895;
   --good-soft: #0f2e2a;
   --warn: #ffd23f;
