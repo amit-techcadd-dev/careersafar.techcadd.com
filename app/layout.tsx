@@ -5,6 +5,7 @@ import { Footer } from "@/components/Footer";
 import { themeInitScript } from "@/components/ThemeToggle";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
+import SnowfallLoader from "../components/snow/SnowfallLoader";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const hostGrotesk = Host_Grotesk({ subsets: ["latin"], variable: "--font-host-grotesk", display: "swap" });
@@ -35,6 +36,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
         <Footer />
+        {/* Christmas snow; shows only from December to 10 January. */}
+        <SnowfallLoader />
       </body>
     </html>
   );
